@@ -1,0 +1,16 @@
+﻿# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Engine Stockfish & arsip (unduh terpisah dari stockfishchess.org)
+stockfish*/
+*.exe
+*.zip
+
+# File lokal pribadi (konfigurasi, template papan, log, shortcut)
+config.json
+templates/
+overlay.log
+*.lnk
